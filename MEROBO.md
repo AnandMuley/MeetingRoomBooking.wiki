@@ -24,7 +24,3 @@ Your login session is valid for 15 mins since login time. Both these details are
 View Details about teams and members in them visit the teams tab
 
 ![Teams](https://github.com/AnandMuley/MeetingRoomBooking/blob/master/src/main/webapp/images/Teams.png)
-
-## Copyright
-
-© Anand Muley
